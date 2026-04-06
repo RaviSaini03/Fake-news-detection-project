@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Fake News Detection</h1>
+
+        <form action="/predict" method="POST">
+            <textarea name="news" rows="10" cols="60" placeholder="Enter news text here...">{{news if news else ''}}</textarea>
+            <br><br>
+            <button type="submit">Check News</button>
+        </form>
+
+        {% if prediction %}
+            <h2 class="{{ 'real' if 'Real' in prediction else 'fake' }}">
+                {{ prediction }}
+            </h2>
+            <h3>AI Explanation</h3>
+            <div class="ai-box">
+                <p>{{ ai_result|safe }}</p>
+            </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>

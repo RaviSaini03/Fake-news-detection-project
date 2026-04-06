@@ -1,0 +1,10 @@
+1. Download dataset (link below)
+    https://www.kaggle.com/datasets/emineyetm/fake-news-detection-datasets
+2. Set the paths accroding to your system.
+3. Install all the libraries from the requirements.txt in a virtual environment.
+4. Open ml-api/train.ipynb
+5. run all cells
+6. This will generate:
+    - fake_news_model.pkl
+    - vectorizer.pkl
+7. Finaly run the app.py

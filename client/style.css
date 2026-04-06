@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 18px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    resize: vertical;
+    font-size: 16px;
+    line-height: 1.5;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+textarea:focus {
+    box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    transform: scale(1.01);
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+h2 {
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 24px;
+    color: white;
+    animation: pop 0.5s ease;
+}
+
+.real {
+    background: rgba(0, 255, 100, 0.25);
+}
+
+.fake {
+    background: rgba(255, 0, 0, 0.25);
+}
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: white;
+    font-size: 24px;
+}
+
+.ai-box {
+    background: rgba(96, 96, 96, 0.2);
+    padding: 22px;
+    border-radius: 15px;
+    text-align: left;
+    color: rgb(255, 255, 255);
+    line-height: 1.8;
+    font-size: 17px;
+    box-shadow: inset 0 0 10px rgba(255,255,255,0.1);
+    margin-top: 10px;
+}
+
+.ai-box p {
+    margin-bottom: 12px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
